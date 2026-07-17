@@ -1,0 +1,10 @@
+.git
+.agents
+.codex
+tmp
+*.exe
+*.test
+coverage.out
+Dockerfile
+docker-compose.yml
+README.md
